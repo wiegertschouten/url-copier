@@ -33,14 +33,14 @@
     const root = host.attachShadow({mode: "closed"});
     root.innerHTML = `
       <style>
-        div { display:flex; align-items:center; gap:9px; white-space:nowrap;
-          background:#202124; color:white; border:1px solid #ffffff25;
-          padding:11px 17px 11px 13px; border-radius:30px;
-          font:500 14px/20px -apple-system,system-ui,sans-serif;
-          box-shadow:0 4px 18px #0003,0 1px 3px #0002 }
+        div { display:flex; align-items:center; gap:8px; white-space:nowrap;
+          background:#000000; color:#ffffff;
+          font:13px/1.4 system-ui,-apple-system,sans-serif;
+          box-shadow:0 6px 20px rgba(0,0,0,.4);
+          padding:10px 12px; border-radius:10px }
       </style>
       <div role="status" lang="en" dir="ltr">
-        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="${ok ? "#80edb9" : "#ffa69c"}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="${ok ? "#1FE000" : "#ffffff"}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="10" cy="10" r="8.5"/>
           <path d="${ok ? "M6 10l2.7 2.7L14 7.4" : "M7 7l6 6M13 7l-6 6"}"/>
         </svg>
